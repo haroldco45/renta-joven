@@ -1,6 +1,12 @@
 {
- "actualizado": "2026-11-30T15:56:47.747Z",
+ "actualizado": "2026-12-01T06:28:02.051Z",
  "noticias": [
+  {
+   "titulo": "Colombia Mayor: Prosperidad Social habilita micrositio para consultas sobre el programa",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2F5V0NoVGxIdVd6a05NU25DYlY1ME8ydjYzaDNqdVd5NS1vc1VHVE1fT1ZvS3VGTnRyMmxqTFF0VkphZldGcURMN084OVFsdXJxWlI2amxXVjljcFNwcUlDSWZOSndjaks5aUExUjUzWTNjaVNXMnhYU1F3VkpYeVZiVXhhdTdKSVJnWldIelpFYk5VNGFVaVQ4ZkU4cHQ4S0djZlZZUWxNUkM4VXUzTXM4NkljV2sxdU5fY0dKRkpmSGVBTjNteg?oc=5",
+   "fuente": "Prosperidad Social",
+   "fecha": "2026-11-30T22:21:26.000Z"
+  },
   {
    "titulo": "Alcaldía de Clemencia reúne a beneficiarios de Renta Ciudadana, Renta Joven y Colombia Mayor",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeWZMVDVScnVncC1JVUREMFhFRTZuVDhpSTJkT082bXNlV2puZFBPdnNVTlI4bGUzSmJzaHlodEZyYVJDeDhTbGl0RDQ2T0dhbFVaN1lwRG5OZDF6MGlqRDBleUx1YVMzS3ctVVc2UHh1eEp3eWpkaDlzbU1Fc2hRbHpUVVE4dFhXZ3BRbXZyOWxCU2IyTVVCSmt3a3VHLUh5bHNqZmc5b1hmcWFuMnBjTGFTNFM1NVJGVEx5Z3FXX0d0dnU2QV9ZVmx6cnh2bW55d2JvblZlOEZwTmdJSHdHMWRJYTczUQ?oc=5",
@@ -24,6 +30,18 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGcxOVlUOHE3YnNDcmR1OGgyMW9mMExxd0c1eVFaUF8yR2w1NGJIR19KN0FUZFA1TWdMVVk3TGY4YXZFdXpJalBLeklNd3hNNzlyc0FZR3RrMURYN285YnZKRHFCVGdweWd2NUtQdlJCRE1pT081R1NnNnhVUU5aWUdYdGdCdks2RThzOGl5Q2xRZm9Yc0ZjMGZTMy1qWE9SUDR0UmtMYlnSAagBQVVfeXFMTmhnMTlZVDhxN2JzQ3JkdThoMjFvZjBMcXdHNXlRWlBfMkdsNTRiSEdfSjdBVGRQNU1nTFVZN0xmOGF2RXV6SWpQS3pJTXd4TTc5cnNBWUd0azFEWDdvOWJ2SkRxQlRncHlndjVLUHZSQkRNaU9PNUdTZzZ4VVFOWllHWHRnQnZLNkU4czhpeUNsUWZvWHNGYzBmUzMtalhPUlA0dFJrTGJZ?oc=5",
    "fuente": "MARCA",
    "fecha": "2026-11-30T05:12:32.000Z"
+  },
+  {
+   "titulo": "Cambios en el SOAT desde el 1 de diciembre: esto es lo que cambia y lo que no afecta a conductores",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNWIzR3YwM1ZWYnJKSjNVMWhxRk1JNHVYNkxUUmlneDB6ejJwRUN6dmFVcWZHaTVWVWNldmlTeUhndHZEdWRvb0NiVkhHNmFhWG5yYTRHSDJVTVpQN0F5SkFUNWc2TWRuNTFMTWt3eFExVmVLTFBFSkF1UU5LQWR5WHhvcHNEdmVOb2N0ZkdUZHY2eDBjX1ZETTBBaELSAZwBQVVfeXFMTzViM0d2MDNWVmJySkozVTFocUZNSTR1WDZMVFJpZ3gwenoycEVDenZhVXFmR2k1VlVjZXZpU3lIZ3R2RHVkb29DYlZIRzZhYVhucmE0R0gyVU1aUDdBeUpBVDVnNk1kbjUxTE1rd3hRMVZlS0xQRUpBdVFOS0FkeVh4b3BzRHZlTm9jdGZHVGR2NngwY19WRE0wQWhC?oc=5",
+   "fuente": "MARCA",
+   "fecha": "2026-11-30T05:12:29.000Z"
+  },
+  {
+   "titulo": "¿Habrá nuevos pagos de Jóvenes en Paz? La actualización oficial de Prosperidad Social",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbWF3UkVwZEdCemtTODVvMVAtbzFUblFZb0hzVGVOSUZ6RjdRU0FRT21SZTRrS2VORWFjaTFFRmhyTmpWTEdJbXA5Y1RYel9ZN3N4M1RnSEEwTkI2MVFyNFBaXzVwbHJrT2RwUE0wQk8wYjdDM1JmemhTOWViVHhvQS1SUDNnZmJla0VSQ0tNQTRhUdIBkgFBVV95cUxPYW9xMWE3T0wzdUt0bW1saXhtdDFJTExIYUo5bWx5bnJReGl3cS0tcEUzbWI5cE1ZbGgwMUVOM3RoWVptU0FRQWwyQ3kyUWpud1lFUUE0aGxEQnVzSU9sR1hhWXltak1qT21sS0I4Q2hZbURJbGZiamxBazlFb19Qd3FaQ0dsOUFrTm5sMVltWDRmdw?oc=5",
+   "fuente": "Noticias RCN",
+   "fecha": "2026-11-30T00:10:51.000Z"
   },
   {
    "titulo": "Beneficiarios de Renta Ciudadana, Renta Joven y Colombia Mayor se reunieron en Clemencia, Bolívar",
@@ -485,27 +503,6 @@
    "fuente": "Zona Cero",
    "imagen": "https://www.bing.com/th?id=ONUT.U9SD642p3MrjgX8TOp21kA&pid=News&w=400&h=300&c=7",
    "fecha": "2026-11-25T12:15:00.000Z"
-  },
-  {
-   "titulo": "Renta Joven entregar&#225; $400.000 a 72.000 estudiantes en Colombia, &#191;cu&#225;ndo pagan?",
-   "url": "https://www.msn.com/es-co/dinero/general/renta-joven-entregar%C3%A1-400-000-a-72-000-estudiantes-en-colombia-cu%C3%A1ndo-pagan/ar-AA2iepFo",
-   "fuente": "El Colombiano on MSN",
-   "imagen": "https://www.bing.com/th?id=ONUT.lX7a6HpYhBck13dQaHYY0w&pid=News&w=400&h=300&c=7",
-   "fecha": "2026-11-25T12:10:41.000Z"
-  },
-  {
-   "titulo": "&#161;Atenci&#243;n! Inicia el sexto pago de Renta Joven por $400.000 a cada beneficiario: Conozca fechas y pico y c&#233;dula",
-   "url": "https://ayudas10.com/subsidios/renta-joven/sexto-pago-renta-joven-noviembre-diciembre-fechas/",
-   "fuente": "Ayudas 10",
-   "imagen": "https://www.bing.com/th?id=ONUT.KKObFKRPpz36N7mvctJTBg&pid=News&w=400&h=300&c=7",
-   "fecha": "2026-11-25T10:22:00.000Z"
-  },
-  {
-   "titulo": "Confirman cu&#225;ndo pagan Renta Joven en noviembre: esta es la fecha",
-   "url": "https://www.eluniversal.com.co/colombia/2026/11/25/confirman-cuando-pagan-renta-joven-en-noviembre-esta-es-la-fecha/",
-   "fuente": "El Universal",
-   "imagen": "https://www.bing.com/th?id=ONUT.xRFUR1Hh2sxiIBHAbk8m5g&pid=News&w=400&h=300&c=7",
-   "fecha": "2026-11-25T10:13:00.000Z"
   }
  ]
 }
