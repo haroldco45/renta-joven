@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T02:09:43.319Z",
+ "actualizado": "2026-12-13T16:23:37.199Z",
  "noticias": [
   {
    "titulo": "Gerencia Regional de Urabá suspende atención presencial por traslado de sede",
@@ -76,6 +76,12 @@
   {
    "titulo": "¿Cómo saber si tiene un giro o subsidio disponible en diciembre?",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lcFdDUDBVWUtNYm83UFE4U0VsZjIzRUtLb0hFYjdzbkhzVG5pYVFNeWp3c3h3WkpmZW4yQkRXNEFDSkgxSEpnMm5fN3ZZOHdseldkbjlBWnF1N01p?oc=5",
+   "fuente": "Wintor ABC",
+   "fecha": "2026-12-07T08:00:00.000Z"
+  },
+  {
+   "titulo": "Renta Ciudadana 2026: cómo consultar si su hogar es beneficiario con la cédula",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYXB5NVZVcC0yRlNwZGxMS1ozaVNJMWNTSUxmOFlnQUxPYUV2YWNBMFRFd2lOUWRXUnphSFpIV1hUZFVCVHZCV254ckplaTV1bnp5ZktUQnRyYmZHbWg1UXE3T09ibnB3WGl5QnRTQWRHRTY3b2c4V19JbzJENDZzaGUwRlEyTDlTMldpU2hB?oc=5",
    "fuente": "Wintor ABC",
    "fecha": "2026-12-07T08:00:00.000Z"
   },
@@ -451,6 +457,12 @@
    "fecha": "2026-11-26T08:00:00.000Z"
   },
   {
+   "titulo": "Renta Joven: inician pagos del ciclo 6 de $400.000; consulte fechas y cómo cobrar",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmpFbDQ3V2pmTjRJUlJFMWpnSXByREhEbzdmM1BVNGk3YTJlZEpFa1ZRUU5GZ2pqeHE1Ml8zTmhmaURNSFV4LVg1YXRKMVdzRlJyb29KT1Y5WWpNdnZiZm1uSUtCWTZCc3VCRElvbC1SYmJHWGZmd0J2emxsT1BtMDE4UFl2aVRmQjBQYUMwRHRscVBZUWpnTElMZUZTZEM4ellMZUdnSlTSAagBQVVfeXFMT1ZrdVJzeXJNUG5FQWNMSjJ2YXpNaEZzY294U25rUmxkZUFtci1uV2VFVTlBM01qNW93RWs1MTNwXzlaRUFZQjBwTVJobUdjWGp0cHBYMjdpZkY4LWVmMWRoM0JEdnFiWlduUzFQZXJtaTV3WUJlUDZtOG0xOG5jdGU3amN6REdpaFllYml5SjFDeGZGdnI3Zi1wcWRwV01ZQThlYWxFVlg3?oc=5",
+   "fuente": "MARCA",
+   "fecha": "2026-11-26T08:00:00.000Z"
+  },
+  {
    "titulo": "Renta Joven: Consulte hoy su sexto pago y c&#243;mo reclamarlo",
    "url": "https://estrelladigital.com.co/economia/renta-joven-pago-beneficiarios/",
    "fuente": "estrelladigital.com.co",
@@ -483,19 +495,6 @@
    "fuente": "Agencia de Periodismo Investigativo",
    "imagen": "https://www.bing.com/th?id=ONUT.RsVWEMjx8NnzvK1BJL57ZA&pid=News&w=400&h=300&c=7",
    "fecha": "2026-11-26T03:34:00.000Z"
-  },
-  {
-   "titulo": "Prosperidad Social anunci&#243; el inicio del sexto ciclo de pagos de Renta Joven, subsidio que entregar&#225; $400.000 a cada beneficiario.",
-   "url": "https://www.colombia.com/actualidad/nacionales/renta-joven-fechas-de-pago-de-los-400000-pesos-por-cedula-614299",
-   "fuente": "Colombia.com",
-   "imagen": "https://www.bing.com/th?id=ONUT.43JtJSBTNXduuXzaoG3eXw&pid=News&w=400&h=300&c=7",
-   "fecha": "2026-11-26T03:04:00.000Z"
-  },
-  {
-   "titulo": "Congreso aprueba 1,1 billones de pesos en transferencias monetarias para el programa Colombia Mayor de Prosperidad Social",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcUt0N2g4Ykp5MmxwOEFxUDc1SWlLWU1mTF9vSWFSX2p4ZGI0cXRqQ01TVHVMeHgwdUlUa2pUZUtUNFM0QWVHTmRxUjlPZnBLeS1mZnFLenZKdi1qSG16SUdYR3EzVFNoaDc2TkhEYk1TSTZBeUdDb2NocnRsSE9WWmMyR3A5T0FDNEJlcFZxajZqNVlnczduZ3BfcGhuYTkzQVRlZkNpUXU0dlkwN2FxTFNWSkFPMDZ5bDlrWUljaTZjY1pDVEVOZThxRDQ5a0ZPSzh4UEV3bFRWVEdDSVRkMWRNZnJ4bWxBMUJINXJiZEE4RFlGU0E?oc=5",
-   "fuente": "Prosperidad Social",
-   "fecha": "2026-11-26T01:45:15.000Z"
   }
  ]
 }
