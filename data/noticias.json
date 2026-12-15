@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T03:07:25.063Z",
+ "actualizado": "2026-12-15T23:36:48.854Z",
  "noticias": [
   {
    "titulo": "Gerencia Regional de Urabá suspende atención presencial por traslado de sede",
@@ -71,6 +71,12 @@
    "titulo": "Renta Ciudadana por WhatsApp: cómo consultar el estado de su hogar",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EUmlTTGdaTFQ2d1JEME1peWhKUmk5WlpHZEtvejc4ZEtmSmRsc0JlYU1HeVVwMlY5bnZud2lfUjBfdUhxcU0yTnE5TnpONGVKaDNQemtIUlFqd3BONWt2NUJ6amc0N0R6cnlrc0xXaFRZS21QTW5lSDZEZUx4UQ?oc=5",
    "fuente": "Wintor ABC",
+   "fecha": "2026-12-08T08:00:00.000Z"
+  },
+  {
+   "titulo": "¿Cómo saber si soy beneficiario de subsidios? Así puede consultar con su cédula en Prosperidad Social",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOckdvbUpMYUM4UGxZTl9vam1OY1Y4VmFveXBUQjZKdXZOcDRGeVZjUWFROXNtbTNxMTBReXVKSGVoYzhYVzk4MkxmNkxYNnRkZ19IMjFLcGtkS1VsY05yUGFVMDgwUkpJQmtLcFdPckNzemR3V2YzMWpWWDcyUl9yZHN4OG1pVXVwbzNVMw?oc=5",
+   "fuente": "Ayudas 10",
    "fecha": "2026-12-08T08:00:00.000Z"
   },
   {
@@ -488,13 +494,6 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVm5qUjdoRVlhNXVxcnhqSUpHcjF2SXVEc25WUC1GZWdpMkdwaXBlYlI0eFZNTW9lb1hCb1Q5aTFYQmRwU3JzUXBYYndsQVlrOWlJUlJCLS13Rjd3cVF1aXFsZ3FQaHpXZjBFVzFvVGxVak1QdktBb0s5Z2doZ1ctR0FVLWJ6aHZ1X25SdkJrSXNKa0dZSDFib2YtQllNRFRhNlNnTWFFTjhBNTlQMTFwV0lMel9NLURxb0kyNjNNZw?oc=5",
    "fuente": "La Patria",
    "fecha": "2026-11-26T04:15:00.000Z"
-  },
-  {
-   "titulo": "Renta Joven: Prosperidad Social entregar&#225; $400.000 a m&#225;s de 72.000 estudiantes",
-   "url": "https://www.agenciapi.co/noticia/academia/renta-joven-prosperidad-social-entregara-400000-mas-de-72000-estudiantes",
-   "fuente": "Agencia de Periodismo Investigativo",
-   "imagen": "https://www.bing.com/th?id=ONUT.RsVWEMjx8NnzvK1BJL57ZA&pid=News&w=400&h=300&c=7",
-   "fecha": "2026-11-26T03:34:00.000Z"
   }
  ]
 }
