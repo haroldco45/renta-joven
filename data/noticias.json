@@ -1,6 +1,12 @@
 {
- "actualizado": "2026-12-16T20:08:17.142Z",
+ "actualizado": "2026-12-17T01:30:20.333Z",
  "noticias": [
+  {
+   "titulo": "En Atlántico, hogares beneficiarios de Renta Ciudadana tienen plazo hasta el 17 de diciembre para firmar acta de compromiso",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM3Y1V2xEQjBObExPM2psdUNrS2x3T3NlUnpoRWVrbnhIMUg1Yk16UndaTlNXaTFNNTR2MDJ2ZmpKSEVPUWdaUE93QmNNbzg1TldaQ2d0M0lELUhXXzdjdXV5dHBjU2dHclNGMkV4SWU0cmVqcWxrVmhUWkx4YUlNUXJQLUdiQTE1SF9LMVphMVBfYzFCanVxX0hZYzFXOFFINTl6RUVLMy1INlRCWmZURTZOd2F2bEVHYXd2c0hFeW8yT3lvTlNtcll0WDdVVGFmalp2ZTNraEJ4NkxXS2RreXcwbW9NNzFUZVlJRTBsZGhmQVhmQ3VOaw?oc=5",
+   "fuente": "Prosperidad Social",
+   "fecha": "2026-12-16T20:50:39.000Z"
+  },
   {
    "titulo": "Subsidios en diciembre de 2026: ¿qué pagos terminaron y cuáles siguen pendientes?",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LU2tyM3NzQWtCNVRROVN3NGhKS0JweURfaVJ4b3NJSnJVZldJV1JsTUZ2NGR0WWlrNm9pRFJmVGdUSmNqVEpOeWlJbFdpR0lwVnBnZnBQR0ZISkdabTRfRUoxT3N5MWRpekxuQmpMOWY0TEpzeW1HUQ?oc=5",
@@ -24,6 +30,12 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbV9lX0k2VzM0Qnlwc2FTUVlGTG9rOUVNRXpzQkhGM1pzZVhGdkFERGJIYTBTRk96Y0MxU2JsSU9kc0pCdVhCZzZ6Y2dvZzc4bDVxMFNpSGlMOUFHV3pqNzMyOFNPR2JTZHF6Z3pNRDdET2gzSFMwUkgwZHFWZHRKdUhhbjdLX2FpM2c4ZmtEbWs0OXNzdDlQR0l0Sld3N1J0VzFveFgteVFjWkpkM1RFTnJBVFlwWDdYZkp3SEFrR1dZc2M4V1ljem5jTFdhRmJEd0xDSHBmZDRKZ0RPT19Z?oc=5",
    "fuente": "Prosperidad Social",
    "fecha": "2026-12-12T18:51:28.000Z"
+  },
+  {
+   "titulo": "Renta Joven: ¿cómo terminaron los pagos de 2026 y qué falta por confirmar para 2027?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DaERmakJLREN6WW11bDhoZlRlemdRNm1ybDVheVU2LUU3emVWd2hLTXl3UmpraUExVWRmVWhYRHJtSV9heUttY2h5OEVYQ1N1dmJFUUdyMy1hUTJ0N1JzWnVZUVVxYUh4ZG1hcG1yTmtQS3A1N3Fzb09VTXlJY2c?oc=5",
+   "fuente": "Wintor ABC",
+   "fecha": "2026-12-12T08:00:00.000Z"
   },
   {
    "titulo": "Prosperidad Social no entrega \"bono extraordinario de Navidad\" de $900.000",
@@ -480,20 +492,6 @@
    "fuente": "estrelladigital.com.co",
    "imagen": "https://www.bing.com/th?id=ONUT.82qVhoIn1506rso3w-PGFQ&pid=News&w=400&h=300&c=7",
    "fecha": "2026-11-26T07:39:00.000Z"
-  },
-  {
-   "titulo": "Sexto pago de Renta Joven: fechas exactas por n&#250;mero de c&#233;dula y puntos habilitados",
-   "url": "https://lakalle.bluradio.com/noticias/economia/sexto-pago-de-renta-joven-fechas-exactas-por-numero-de-cedula-y-puntos-habilitados-so35",
-   "fuente": "La Kalle 96.9 FM",
-   "imagen": "https://www.bing.com/th?id=ONUT.wCXeZPcNT5lp_q2TOlDJxw&pid=News&w=400&h=300&c=7",
-   "fecha": "2026-11-26T07:12:00.000Z"
-  },
-  {
-   "titulo": "Renta Joven 2026 entra en cuenta regresiva: estos son los &#250;ltimos d&#237;as para reclamar el pago de $400.000",
-   "url": "https://www.msn.com/es-co/dinero/apoyo-y-previsi%C3%B3n-del-gobierno/renta-joven-2026-entra-en-cuenta-regresiva-estos-son-los-%C3%BAltimos-d%C3%ADas-para-reclamar-el-pago-de-400-000/ar-AA2iigAI",
-   "fuente": "Portafolio on MSN",
-   "imagen": "https://www.bing.com/th?id=ONUT.3Xa2_cv8UK6Ph5RQtHq8FA&pid=News&w=400&h=300&c=7",
-   "fecha": "2026-11-26T05:37:15.000Z"
   }
  ]
 }
