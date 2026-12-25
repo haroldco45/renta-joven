@@ -1,11 +1,17 @@
 {
- "actualizado": "2026-12-25T04:24:23.425Z",
+ "actualizado": "2026-12-25T11:42:44.121Z",
  "noticias": [
   {
    "titulo": "Colombia Mayor: Prosperidad Social entregará hasta 430.000 pesos a más de 32.700 beneficiarios en Caquetá",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEc3cEtaU2F5RmZyWUdoS0lhRl9MZUl5OWQ1ZW9BWFVVS2RDemVaRnBUMzluWkFySEktaTlnX3VpVFRLRkc1OGxWLTAzc3VIZWMwaDhSUjNlOUFlWElpMXpEbk5tYVI2UjJ0NVJIVFB5a0Zvc3kzYWYwV3AwaC1KU093eEpTYmhXRzZ1OEo3Wmt0YlNwUXl5VWhoNnFRQ1haZkxDOHdQUFJkNGNoQnVBMkNfYXNIT2h1bDloRHF5ajRicEJVMDdaVjZIYlNSclRjcWxheDBSRUdjaUdvRHdGYQ?oc=5",
    "fuente": "Prosperidad Social",
    "fecha": "2026-12-25T00:31:27.000Z"
+  },
+  {
+   "titulo": "Colombia Mayor: Prosperidad Social entregará hasta 430.000 pesos a más de 140 mil beneficiarios en Atlántico",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaTJWa3lyNVl0azNXanhORE1WYnRvU3RYUGRzVlNtWUkwSTZFOEoybjdqVkdEZkNvV0xzbUtBeDlZXzZIWVl6UXR0U2wzM3BPUDRzOGdRSmlnZXpQbkpkRXdlUGw2dTR1UmgyQzJwWE1GX2JIMnd3ZTBac1FGcTBOUlpzdTgyMTluNG1hcC1FTjAwUHpaZjBpRnlYdU95RGprRl83bXVJTHNmMnZCaXJEclI0MXh4S29mbTVrSFZzSDRUMDNuS1J2bmd6bHYyZ0VpTTFqbzQ1WnhDVkx6VFViLXdadUc?oc=5",
+   "fuente": "Prosperidad Social",
+   "fecha": "2026-12-25T00:16:28.000Z"
   },
   {
    "titulo": "Colombia Mayor: Prosperidad Social entregará hasta 430.000 pesos a más de 24 mil beneficiarios en Arauca",
@@ -18,6 +24,12 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZV9uQ2xYd1JWM3Voa3d6S00yOE5XWVFJRUk4RmtqRGI4Q0JZdTc4WU90YTA2Mmx2YmNQb0pMczFTQlJNMF8yblVJbGpmMDE4SmxBcno1aWN1OTd2cEZjQlpRUnNOSXl2cEdYSnBJTm9GLU9RVHFiYWhqWGNScnU4M3laY3VrNVFkX0pxOWtfdVp2dUFCZ0dQWVNXcE13UWYwZnBEUk40N0JiUi1NUjBzeEdqdnBGdlh4XzNES0FYQ0NzV2E2WGIxa0VQdXlVamswWEdTdEExSFZ0SVpqemc?oc=5",
    "fuente": "Prosperidad Social",
    "fecha": "2026-12-24T23:04:02.000Z"
+  },
+  {
+   "titulo": "Colombia Mayor: Prosperidad Social entregará hasta 430.000 pesos a más de 28.000 beneficiarios en Casanare",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTEVmS0NNTk5fX2wwdHpUSHNkR2NwbURLblM1dHQ0RFE5M3QzcnhiMlJEX25veVNTTjNCVFpJOERRcWxhZlZyeFFRYWczMUZNdzQ1M0JJUkFTWGlkY1hpNUt4dU1na3VvV0hHMEg5LTVlM3dZTURqZ0pFbjBIM3ZDRU5yUVo3aFYzZmxPTGlscjFieXpjM0xFbm5MRmVHZGo1NGVzcHE2SWtkLTJBNmRsb3lTYVVfNlZjTEVNekFXbDk4SDducHZaem00aFIteUFVLUU1Q3FVVjJ6U3QxRDQ5N1ZB?oc=5",
+   "fuente": "Prosperidad Social",
+   "fecha": "2026-12-24T22:37:04.000Z"
   },
   {
    "titulo": "Colombia Mayor: Prosperidad Social entregará hasta 430.000 pesos a más de 45 mil beneficiarios en La Guajira",
@@ -469,28 +481,16 @@
    "fecha": "2026-11-28T16:03:59.000Z"
   },
   {
+   "titulo": "¿Cómo puede retirar el giro del Ingreso Mínimo Garantizado de noviembre 2026? Estas son las formas",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2tzZFVwa2VOR3BxZGFDOU0tYU8yMG8wZlB3ekRvcG56TUtzazk3bXFjTzBST1lxd3JUeXNWbUEyeTZ0R05GVWVKdFRFS2c0M1AtTkhvc19uQTNzYXBjV2EyQWZFSWFBQmE5Sjktc09sR2k2cTlIU2pFcVJDUXFRRW8xMFVWT3Vsam10b0R4TkNrc19FdUVtbXBVWS1MSjI5MDltYmk5NENrakFHaVZTVzFWcDFCNTJqbFJLMmNQa0JMTGVRTk9KcnN4QdIB3wFBVV95cUxPZHpKTWh4WUdRQ3JpYzgzOFBrMU9ubU1xdi15OHpGQXVTc2VQMFJpbzVTSWVOOE5xajNzRWdYSTE5WmxJMzFyZHNIRVpWX05JTUFlamM1U3RLVzh4UmNaeDZPU3VoZ3BQWFVpbEVxV0FYWEN1S09jNHNxeV9wWHUzWFdtUmxGTG8wN0NCRFhQeG5DNVR4ajY4a3RZNGVsdnZkYlBhQ05JVmZ6cmJXcl9vM0FTeTNPby1PRVoyUUZ2c2V4cVVaVDFvNUdlLVRXblo2S052Z1NsWHNrRFRURk5F?oc=5",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-11-28T08:00:00.000Z"
+  },
+  {
    "titulo": "Prosperidad Social en Sucre alerta sobre 4 modalidades de estafa y suplantación",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNHBuZ0J2N2ZuM05WVTJYR3NPZkhUdGJnM3Q2TFNUVEVtWGdWMk9fNngwdkFyaVZOSmZxbDFYSzBDb0dscnptQ05Fc2tfbVZ4MGdaQnV2b0dTVE1LblFLMTdpbl83ZUc3Nk9xY2xHekV2UE00WUgzckVjbXg0OUk4d0xoRW1qZzR0eDA5d05KNWwzbEVQRWZIeFZqdUVYTHA4ZGdIWmswZ013T3lqZ3lMd2NDZGI1RFFIY1NSYXhPajlZbzg?oc=5",
    "fuente": "ELHERALDO.CO",
    "fecha": "2026-11-27T16:55:58.000Z"
-  },
-  {
-   "titulo": "Prosperidad Social inicia el pago del sexto ciclo de Renta Joven para más de 72.000 estudiantes",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0g4VnYxQzFjUnFna3Fmb3lzakdWN19GOTJqOC1RWUVIQkJQX2lsY3owUHY5c0xmLU5uSnVIYi1TNHpnRF90dmd0S2ZkdnQxVExKTGVMUFZkZWFRcWRrQ01uT0hwSm5LUTB3d1E5TlpLN1FtUzZDak1DbGhKVFdZdjNUMHNja2JRVHZrallEUURxUjE2M200LWN3cGpwNXZGWldYNzN1Q0ZHMEZmMmdpVHF6VkM?oc=5",
-   "fuente": "IFM Noticias",
-   "fecha": "2026-11-27T15:28:29.000Z"
-  },
-  {
-   "titulo": "Prosperidad Social ejercerá la secretaría técnica de la Mesa de Equidad y aportará a la superación de la pobreza de 3,6 millones de colombianos",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNeUhnUmdMMlJWbmlZbzVCcjFZNkRCeWRXUVlBVVR5ejZfcTU2UWpPUVh6MlFGQ0ttOFlhZGg1NnQwUXNKYXpsNjRfUHhwUzE4ZC15X3NkRFU5RWE1QkZ4emFlbDJqUVNwMXlDdlRkRnVXQXNad3lRSVAxd0NrNGtEdTlqQTRMWkxfbTlPUWJRbndQcENfZHY0ajhyTk1ScDdxQ28xSTJ5M3ZzaVZKMzZzX1VoVjNlTnU3SVFKejM3aUIzY1htZFI0R1Y1S1FvS3JGVnpjSFlNMFJFdER6LURWOVR0cWUxWE5ZUkVVSlVsWmZnTnRUc3pJZmFqOW4tQV9qZGM0bVIwbUFaMmZadEt3bFpfUQ?oc=5",
-   "fuente": "Prosperidad Social",
-   "fecha": "2026-11-27T15:26:14.000Z"
-  },
-  {
-   "titulo": "Mesa de Equidad Archives",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81Y2Z6RTlCem1kNllNblVjYnVqS0xCeU80ZjhXNjZkM09MWmJtLXkwS2JZNWpfREhWbEJzWnJPcUJpNlVYelZINGF6Sk82aktuVlNmamFvNHU3M2VLUkVhQnZ3TzlSaFlCWWJjdUlsNA?oc=5",
-   "fuente": "Prosperidad Social",
-   "fecha": "2026-11-27T15:26:14.000Z"
   }
  ]
 }
